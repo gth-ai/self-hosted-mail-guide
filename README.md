@@ -1,23 +1,21 @@
-# Self-Hosted Mail Server Guide / Guide de serveur courriel auto-hébergé
+# Self-Hosted Mail Server Guide
 
 Complete step-by-step guide for deploying a self-hosted mail server using **Mailcow** on a **Contabo VPS** running Ubuntu 24.04 LTS.
 
-Guide complet étape par étape pour déployer un serveur de courriel auto-hébergé avec **Mailcow** sur un **VPS Contabo** sous Ubuntu 24.04 LTS.
+## Guides
 
-## What's Inside / Contenu
+- **[English Guide](guide_eng.md)**
+- **[French Guide / Guide en français](guide_fr.md)**
 
-- **[English Guide](guide_eng.md)** — Full guide in English
-- **[Guide en français](guide_fr.md)** — Guide complet en français
+## Topics Covered
 
-## Topics Covered / Sujets couverts
-
-- VPS selection and setup / Sélection et configuration du VPS
+- VPS selection and setup (Contabo)
 - DNS configuration (MX, SPF, DKIM, DMARC)
 - Mailcow installation and configuration
 - Mailbox creation (UI + API)
-- Email deliverability testing / Test de délivrabilité
+- Email deliverability testing
 - Migration from Zoho Mail
-- Server security (SSH, Fail2ban, firewall)
+- Server security (SSH keys, Fail2ban, firewall)
 - Client configuration (Gmail, Outlook, Apple Mail)
 - Maintenance, backups, and troubleshooting
 
@@ -34,10 +32,10 @@ Guide complet étape par étape pour déployer un serveur de courriel auto-hébe
 | **Nginx** | Reverse proxy + TLS |
 | **Let's Encrypt** | SSL certificates |
 
-## Cost / Coût
+## Cost
 
-~**$5.88/month** (~70.56 $/year) on Contabo Cloud VPS 10 with auto-backup.
+~**$5.88/month** (~$70.56/year) on Contabo Cloud VPS 10 with auto-backup.
 
-## Author / Auteur
+## Author
 
 Hadrien Gayap — March 2026
